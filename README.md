@@ -1,9 +1,9 @@
-# appneural-cli-tools
+# appneural-cli-tool
 
 This package provides additional tools for the APPNEURAL CLI ecosystem.
 
 ## Commands
 
-- tools
+- tool
 
 Refer to the CLI help for usage details.
